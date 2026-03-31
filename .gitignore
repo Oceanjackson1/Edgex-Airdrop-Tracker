@@ -1,0 +1,29 @@
+# Data
+data/
+*.json
+*.csv
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Metabase session
+/tmp/metabase_session.json
+
+# Config with real secrets (use .example files as template)
+config.py
+edge-monitor/collector/collector.py
+edge-monitor/.env
